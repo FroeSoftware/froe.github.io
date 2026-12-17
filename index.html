@@ -56,7 +56,7 @@ input,textarea{width:100%;padding:12px 14px;border-radius:12px;border:1px solid 
 <section id="apps"><h2>Apps</h2><p class="sub">Free apps built to be simple, customizable, and actually enjoyable to use.</p>
 
 <div class="card">
-<span class="badge">Featured</span>
+<span class="badge">New Release — v0.2.1</span>
 <h3>Foldex</h3><p class="tagline">Your entire media library. Your way.</p>
 <p>Foldex is a media library that works the way you already think — like a file system, but built for actually enjoying your collection.</p>
 <div id="foldex-more">
@@ -65,9 +65,11 @@ input,textarea{width:100%;padding:12px 14px;border-radius:12px;border:1px solid 
 <p><b>Games that just work:</b> Set up a game launcher, turn on Use Proton, and Foldex does the rest. It finds your Steam Proton builds automatically and sets them up to run your .exe files — without ever opening Steam. ROMs will automatically link to their matching emulator, so your retro collection just clicks and plays.</p>
 <p><b>Movies and music, no lock-in:</b> Movies play in your system’s default video player. Music plays in your system’s default player. No forced player, no weird formats, just your files playing where you want them.</p>
 <p><b>Cover art, handled:</b> Every item can have custom cover art if you want it. By default, Foldex auto-fetches images for your content, so your library looks great without any extra work.</p>
+<p><b>Folders inside folders:</b> Subsections nest as deep as you like, with breadcrumb navigation and counts that roll up — and deleting a folder moves its contents up a level instead of destroying them.</p>
+<p><b>Install (Ubuntu / Debian):</b> Grab the .deb from the release page, then:<br><code>sudo apt install ./foldex_0.2.1_amd64.deb</code><br>Prefer no install? The AppImage runs anywhere: <code>chmod +x Foldex-0.2.1.AppImage &amp;&amp; ./Foldex-0.2.1.AppImage</code></p>
 </div>
 <div class="row"><button class="btn btn-glass" onclick="var m=document.getElementById('foldex-more');m.classList.toggle('open');this.textContent=m.classList.contains('open')?'Read Less':'Read More'">Read More</button></div>
-<div class="row"><button class="btn btn-muted" disabled="">Coming Soon</button></div>
+<div class="row"><a class="btn" href="https://github.com/FroeSoftware/foldex/releases/latest">Download</a></div><p style="color:rgba(255,255,255,.55);font-size:13px;margin:14px 0 0">Built with Muse, Meta's AI agent — specified and tested by froe.</p>
 </div>
 <div class="card">
 <span class="badge">New Release — v1.0.0</span>
